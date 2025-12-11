@@ -44,7 +44,7 @@ git clone [https://github.com/pdrChaves/FitShare.git](https://github.com/pdrChav
 cd FitShare
 ```
 
-###2. Restauração e Compilação
+### 2. Restauração e Compilação
 
 ```Bash
 dotnet restore
@@ -54,7 +54,7 @@ dotnet restore
 dotnet build
 ```
 
-###3. Execução
+### 3. Execução
 
 ```Bash
 # Exemplo para rodar no Windows:
